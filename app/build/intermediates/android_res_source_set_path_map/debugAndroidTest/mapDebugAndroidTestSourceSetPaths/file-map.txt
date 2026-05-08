@@ -1,0 +1,5 @@
+com.apkvault.app.test.app-androidTest-0 C:\Projects\APK_Extract_Decompiler\ApkVault_project_v2\app\build\generated\res\resValues\androidTest\debug
+com.apkvault.app.test.app-updated_navigation_xml-1 C:\Projects\APK_Extract_Decompiler\ApkVault_project_v2\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.apkvault.app.test.app-mergeDebugAndroidTestResources-2 C:\Projects\APK_Extract_Decompiler\ApkVault_project_v2\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.apkvault.app.test.app-mergeDebugAndroidTestResources-3 C:\Projects\APK_Extract_Decompiler\ApkVault_project_v2\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.apkvault.app.test.app-debugAndroidTest-4 C:\Projects\APK_Extract_Decompiler\ApkVault_project_v2\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
